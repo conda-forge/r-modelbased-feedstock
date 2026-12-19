@@ -1,4 +1,4 @@
-{% set version = "0.19.0" %}
+{% set version = "0.20.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/modelbased_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/modelbased/modelbased_{{ version }}.tar.gz
-  sha256: 162e6c4789f4abb6a97f161b26bbd0348173e37320bc6ff408bfd7f31fbf65c1
+  sha256: 87c2db0b53583435d7679d49d8f3c95ee7941b68e3f87c22030e8a2298c3e735
 
 build:
   number: 0
