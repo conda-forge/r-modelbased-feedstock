@@ -3,7 +3,7 @@
 
 package:
   name: r-modelbased
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 162e6c4789f4abb6a97f161b26bbd0348173e37320bc6ff408bfd7f31fbf65c1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
